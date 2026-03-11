@@ -1,0 +1,9 @@
+Filetype: Flipper Asset Pack
+Version: 1
+
+# NullSec Unleash Hell Theme Pack
+# https://github.com/bad-antics/nullsec-unleash-hell
+
+Name: NullSec_Unleash_Hell
+Author: bad-antics
+Version: 1.0.0

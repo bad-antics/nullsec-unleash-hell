@@ -1,0 +1,46 @@
+Filetype: Flipper Animation Manifest
+Version: 1
+
+# NullSec Unleash Hell Theme Pack
+# https://github.com/bad-antics/nullsec-unleash-hell
+# Author: bad-antics
+
+Name: L1_UnleashHell_Hellfire_128x64
+Min level: 1
+Max level: 10
+Weight: 8
+
+Name: L1_UnleashHell_Demon_128x64
+Min level: 1
+Max level: 10
+Weight: 8
+
+Name: L1_UnleashHell_InfernoScan_128x64
+Min level: 1
+Max level: 10
+Weight: 7
+
+Name: L1_UnleashHell_ChaosMatrix_128x64
+Min level: 1
+Max level: 10
+Weight: 7
+
+Name: L2_UnleashHell_HellCode_128x64
+Min level: 11
+Max level: 20
+Weight: 8
+
+Name: L2_UnleashHell_Damnation_128x64
+Min level: 11
+Max level: 20
+Weight: 8
+
+Name: L3_UnleashHell_DarkLord_128x64
+Min level: 21
+Max level: 30
+Weight: 8
+
+Name: L3_UnleashHell_Apocalypse_128x64
+Min level: 21
+Max level: 30
+Weight: 8

@@ -1,0 +1,14 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Preview PNGs inside animation dirs (keep .bm files and GIF previews)
+asset_pack/**/Anims/**/frame_*.png
